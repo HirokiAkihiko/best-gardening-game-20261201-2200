@@ -1,0 +1,24 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1d3a24;
+  font-family: system-ui, sans-serif;
+}
+.stage { height: 100%; display: flex; flex-direction: column; }
+#game {
+  display: block;
+  width: 100%;
+  height: calc(100% - 28px);
+  object-fit: contain;
+  cursor: crosshair;
+}
+.hint {
+  margin: 0;
+  height: 28px;
+  line-height: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: #d8ecd0;
+  background: #1d3a24;
+}
